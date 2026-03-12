@@ -1,0 +1,211 @@
+.artwork-detail {
+  min-height: 100vh;
+  padding: 40px 0 80px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dust);
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 40px;
+  transition: color 0.2s;
+}
+.back-link:hover { color: var(--clay); }
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  margin-bottom: 80px;
+  align-items: start;
+}
+
+.detail-img-wrap {
+  position: relative;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px var(--shadow);
+}
+
+.detail-img-wrap img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+}
+
+.detail-sold-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(26,10,0,0.75);
+  color: white;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: 2px;
+}
+
+.detail-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.detail-region {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--dust);
+}
+
+.detail-title {
+  font-size: clamp(28px, 4vw, 44px);
+  margin-bottom: 24px;
+  line-height: 1.15;
+}
+
+.detail-artisan {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  background: var(--cream);
+  border-radius: 4px;
+  text-decoration: none;
+  color: var(--ink);
+  margin-bottom: 28px;
+  transition: background 0.2s;
+}
+.detail-artisan:hover { background: var(--pale); }
+
+.detail-artisan img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.detail-artisan-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dust);
+  margin-bottom: 2px;
+}
+
+.detail-artisan-name {
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-display);
+}
+
+.detail-artisan-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--dust);
+  margin-top: 2px;
+}
+
+.detail-price {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 700;
+  color: var(--clay);
+  margin-bottom: 16px;
+  line-height: 1;
+}
+
+.detail-description {
+  font-family: var(--font-accent);
+  font-size: 17px;
+  line-height: 1.8;
+  color: rgba(26,10,0,0.7);
+  margin-bottom: 20px;
+}
+
+.detail-availability {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--sage);
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.detail-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.wishlist-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 1.5px solid var(--clay);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--clay);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.wishlist-action-btn:hover,
+.wishlist-action-btn.active {
+  background: var(--clay);
+  color: white;
+}
+
+.craft-heritage-inline {
+  border-top: 1px solid var(--pale);
+  padding-top: 24px;
+}
+
+.craft-heritage-inline h3 {
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dust);
+  margin-bottom: 12px;
+  font-family: var(--font-body);
+  font-weight: 500;
+}
+
+.craft-heritage-inline p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(26,10,0,0.65);
+  margin-bottom: 12px;
+}
+
+.view-artisan-link {
+  color: var(--clay);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+.view-artisan-link:hover { text-decoration: underline; }
+
+.related-section {
+  border-top: 1px solid var(--pale);
+  padding-top: 60px;
+}
+
+@media (max-width: 1024px) {
+  .detail-layout { grid-template-columns: 1fr; gap: 40px; }
+}
